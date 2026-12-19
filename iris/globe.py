@@ -18,7 +18,7 @@ async def _handle_browser(websocket):
         _connected_browsers.discard(websocket)
 
 
-async def start_globe_server(host: str = "127.0.0.1", port: int = 8765):
+async def start_globe_server(host: str = "localhost", port: int = 8765):
     """Start the WebSocket server; the caller owns and must close the returned server."""
     return await serve(
         _handle_browser,
@@ -27,7 +27,7 @@ async def start_globe_server(host: str = "127.0.0.1", port: int = 8765):
         ping_interval=20,
         ping_timeout=20,
         max_size=64 * 1024,
-        origins=[re.compile(r"^https?://(localhost|127\\.0\\.0\\.1)(:\\d+)?$")],
+        origins=[re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\\d+)?$")],
     )
 
 

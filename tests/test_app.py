@@ -11,7 +11,7 @@ def test_health():
         response = client.get("/api/health")
         assert response.status_code == 200
         assert response.json()["name"] == "IRIS"
-        assert response.json()["globe_websocket"] == "ws://127.0.0.1:8765"
+        assert response.json()["globe_websocket"] == "ws://localhost:8765"
 
 
 def test_home():

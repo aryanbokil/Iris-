@@ -3,8 +3,6 @@ import asyncio
 from fastapi.testclient import TestClient
 
 from iris.main import app, execute_globe_tool
-from iris.database import init_db
-
 
 def test_health():
     with TestClient(app) as client:

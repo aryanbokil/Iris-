@@ -28,7 +28,7 @@ The dashboard itself must implement the corresponding message listener and apply
 
 ## Security boundary
 
-This is an early local prototype. It does not have authentication and must not be exposed to the public internet. The globe WebSocket binds to `127.0.0.1` by default. Do not change this to `0.0.0.0` without adding authentication and an explicit network security design. Device automation remains permission-controlled and is not unrestricted.
+This is an early local prototype. It does not have authentication and must not be exposed to the public internet. The globe WebSocket binds to `localhost` (loopback) by default. Do not change this to `0.0.0.0` without adding authentication and an explicit network security design. Device automation remains permission-controlled and is not unrestricted.
 
 ## Run locally (Windows)
 

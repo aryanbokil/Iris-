@@ -27,7 +27,7 @@ async def start_globe_server(host: str = "localhost", port: int = 8765):
         ping_interval=20,
         ping_timeout=20,
         max_size=64 * 1024,
-        origins=[re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\\d+)?$")],
+        origins=[re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$")],
     )
 
 

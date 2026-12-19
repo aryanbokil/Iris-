@@ -14,9 +14,9 @@ IRIS is a Python-first, mobile-friendly personal AI assistant prototype.
 
 IRIS starts a local WebSocket server alongside the FastAPI app:
 
-- WebSocket URL: `ws://127.0.0.1:8765`
+- WebSocket URL: `ws://localhost:8765`
 - Bind address: loopback only (not exposed to your LAN or the public internet).
-- The dashboard should connect using `new WebSocket("ws://127.0.0.1:8765")`.
+- The dashboard should connect using `new WebSocket("ws://localhost:8765")`.
 - IRIS sends plain JSON messages (no envelope) for the supported commands:
   - `{"action":"fly_to","lat":19.076,"lon":72.8777,"label":"Mumbai"}`
   - `{"action":"set_theme","theme":"spiderman"}`
